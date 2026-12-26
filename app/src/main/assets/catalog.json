@@ -1,0 +1,303 @@
+{
+  "sounds": [
+    {
+      "group": "Water",
+      "name": "Lake shore"
+    },
+    {
+      "group": "Water",
+      "name": "Ocean waves"
+    },
+    {
+      "group": "Water",
+      "name": "Creek"
+    },
+    {
+      "group": "Water",
+      "name": "Soft tide"
+    },
+    {
+      "group": "Water",
+      "name": "Waterfall"
+    },
+    {
+      "group": "Water",
+      "name": "Water drops"
+    },
+    {
+      "group": "Water",
+      "name": "Underwater"
+    },
+    {
+      "group": "Water",
+      "name": "Bubbles"
+    },
+    {
+      "group": "Water",
+      "name": "Deep calls"
+    },
+    {
+      "group": "Weather",
+      "name": "Window rain"
+    },
+    {
+      "group": "Weather",
+      "name": "Drizzle"
+    },
+    {
+      "group": "Weather",
+      "name": "Downpour"
+    },
+    {
+      "group": "Weather",
+      "name": "Tin roof"
+    },
+    {
+      "group": "Weather",
+      "name": "Thunder"
+    },
+    {
+      "group": "Weather",
+      "name": "Distant storm"
+    },
+    {
+      "group": "Weather",
+      "name": "Pine breeze"
+    },
+    {
+      "group": "Weather",
+      "name": "Winter wind"
+    },
+    {
+      "group": "Weather",
+      "name": "Desert gusts"
+    },
+    {
+      "group": "Wild",
+      "name": "Crickets"
+    },
+    {
+      "group": "Wild",
+      "name": "Tree frogs"
+    },
+    {
+      "group": "Wild",
+      "name": "Owl"
+    },
+    {
+      "group": "Wild",
+      "name": "Songbirds"
+    },
+    {
+      "group": "Wild",
+      "name": "Cicadas"
+    },
+    {
+      "group": "Wild",
+      "name": "Fireflies"
+    },
+    {
+      "group": "Wild",
+      "name": "Rustling leaves"
+    },
+    {
+      "group": "Wild",
+      "name": "Whistling wind"
+    },
+    {
+      "group": "Wild",
+      "name": "Marsh"
+    },
+    {
+      "group": "Cozy",
+      "name": "Fireplace"
+    },
+    {
+      "group": "Cozy",
+      "name": "Embers"
+    },
+    {
+      "group": "Cozy",
+      "name": "Electric fan"
+    },
+    {
+      "group": "Cozy",
+      "name": "Ceiling fan"
+    },
+    {
+      "group": "Cozy",
+      "name": "Air vent"
+    },
+    {
+      "group": "Cozy",
+      "name": "Old clock"
+    },
+    {
+      "group": "Cozy",
+      "name": "Cabin creaks"
+    },
+    {
+      "group": "Cozy",
+      "name": "Kettle"
+    },
+    {
+      "group": "Cozy",
+      "name": "Radiator"
+    },
+    {
+      "group": "Travel",
+      "name": "Night train"
+    },
+    {
+      "group": "Travel",
+      "name": "Rail joints"
+    },
+    {
+      "group": "Travel",
+      "name": "City hush"
+    },
+    {
+      "group": "Travel",
+      "name": "Passing cars"
+    },
+    {
+      "group": "Travel",
+      "name": "Jet cabin"
+    },
+    {
+      "group": "Travel",
+      "name": "Car ride"
+    },
+    {
+      "group": "Travel",
+      "name": "Boat engine"
+    },
+    {
+      "group": "Travel",
+      "name": "Ship hull"
+    },
+    {
+      "group": "Travel",
+      "name": "Spacecraft"
+    },
+    {
+      "group": "Noise",
+      "name": "White noise"
+    },
+    {
+      "group": "Noise",
+      "name": "Pink noise"
+    },
+    {
+      "group": "Noise",
+      "name": "Brown noise"
+    },
+    {
+      "group": "Noise",
+      "name": "Green noise"
+    },
+    {
+      "group": "Noise",
+      "name": "Blue noise"
+    },
+    {
+      "group": "Noise",
+      "name": "Violet noise"
+    },
+    {
+      "group": "Noise",
+      "name": "Grey noise"
+    },
+    {
+      "group": "Noise",
+      "name": "Deep rumble"
+    },
+    {
+      "group": "Noise",
+      "name": "Soft static"
+    }
+  ],
+  "scenes": [
+    {
+      "title": "Moonlit Lake",
+      "index": 0,
+      "vol": {
+        "0": 69,
+        "15": 40,
+        "18": 24
+      }
+    },
+    {
+      "title": "Rainy Window",
+      "index": 1,
+      "vol": {
+        "9": 72,
+        "13": 28,
+        "38": 45
+      }
+    },
+    {
+      "title": "Ember Lodge",
+      "index": 2,
+      "vol": {
+        "16": 36,
+        "27": 78,
+        "33": 24
+      }
+    },
+    {
+      "title": "Starbound",
+      "index": 3,
+      "vol": {
+        "44": 66,
+        "46": 20,
+        "52": 37
+      }
+    },
+    {
+      "title": "Tidal Drift",
+      "index": 4,
+      "vol": {
+        "1": 76,
+        "4": 12,
+        "15": 20
+      }
+    },
+    {
+      "title": "Winter Pines",
+      "index": 5,
+      "vol": {
+        "16": 54,
+        "24": 24,
+        "28": 55
+      }
+    },
+    {
+      "title": "Deep Blue",
+      "index": 6,
+      "vol": {
+        "6": 76,
+        "7": 37,
+        "8": 31
+      }
+    },
+    {
+      "title": "Violet Storm",
+      "index": 7,
+      "vol": {
+        "11": 60,
+        "12": 36,
+        "13": 52
+      }
+    },
+    {
+      "title": "Night Train",
+      "index": 8,
+      "vol": {
+        "10": 42,
+        "36": 65,
+        "37": 47
+      }
+    }
+  ]
+}

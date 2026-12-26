@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0,user-scalable=no">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; frame-src 'none'">
+<title>Dreamscape</title>
+<style>
+@font-face{font-family:DM;src:url(fonts/DMSans_400Regular.ttf)}
+@font-face{font-family:DM;font-weight:700;src:url(fonts/DMSans_700Bold.ttf)}
+@font-face{font-family:Lora;src:url(fonts/Lora_400Regular.ttf)}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;touch-action:manipulation;user-select:none;-webkit-user-select:none}
+html,body{width:100%;height:100%;margin:0;overflow:hidden;background:#090b19;color:#e8dbff;overscroll-behavior:none}
+#stage{position:absolute;top:0;overflow:hidden;transform-origin:0 0}
+#motion,#photo,#front,#tap,#list,#extent,button,input{position:absolute;left:0;top:0;border:0;margin:0;padding:0;display:block}
+#front,#tap{width:100%;height:100%}
+#list{overflow:auto;overscroll-behavior:contain;touch-action:pan-y}
+#extent{position:relative;overflow:hidden;touch-action:pan-y}
+::-webkit-scrollbar{display:none}
+button{background:transparent;border-radius:14px;cursor:pointer;color:transparent}
+button:active{background:#ccb4ff22}
+button:focus-visible{outline:2px solid #eddcff;outline-offset:-2px}
+input[type=range]{appearance:none;-webkit-appearance:none;background:transparent;touch-action:pan-y}
+input[type=range]::-webkit-slider-runnable-track{background:transparent}
+input[type=range]::-webkit-slider-thumb{appearance:none;-webkit-appearance:none;background:transparent;width:18px;height:42px}
+input:focus-visible{outline:2px solid #ccb4ff}
+</style></head>
+<body><div id="stage">
+<img id="photo" alt=""><canvas id="motion" aria-hidden="true"></canvas>
+<canvas id="front" aria-hidden="true"></canvas><div id="tap"></div><div id="list"><div id="extent"></div></div>
+</div>
+<script src="geometry.js"></script><script src="world.js"></script><script src="player.js"></script>
+<script src="actions.js"></script><script src="host.js"></script>
+</body></html>
